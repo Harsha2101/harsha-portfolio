@@ -609,10 +609,12 @@ p {
   font-weight:600;
 }
 
-.nav{
-  justify-content:space-between;
-  z-index:1000;
-}
+  .nav{
+    flex-direction:column;
+    height:auto;
+    padding:20px;
+    gap:15px;
+  }
 
 .navLinks{
   display:flex;
@@ -631,7 +633,10 @@ p {
 }
 
 @media(max-width:768px){
-  .navLinks{
-    display:none;
+   .navLinks{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
   }
 }
