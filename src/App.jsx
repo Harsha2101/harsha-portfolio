@@ -338,43 +338,60 @@ function App() {
 
   <div className="contactGrid">
 
-    <div className="contactCard">
-      <h4>Email</h4>
-      <p>pandeyharsha321@gmail.com</p>
-    </div>
-
-    <div className="contactCard">
-      <h4>Location</h4>
-      <p>Amravati, Maharashtra</p>
-    </div>
-
-    <div className="contactCard">
-      <h4>LinkedIn</h4>
-      <p>(Updating)</p>
-    </div>
-
-    <div className="contactCard">
-      <h4>GitHub</h4>
-      <p>(Updating)</p>
-    </div>
-
+  <div className="contactCard">
+    <h4>Email</h4>
+    <p>pandeyharsha321@gmail.com</p>
   </div>
+
+  <div className="contactCard">
+    <h4>Location</h4>
+    <p>Amravati, Maharashtra</p>
+  </div>
+
+  <div className="contactCard">
+    <h4>LinkedIn</h4>
+    <p>linkedin.com/in/harsha-pande</p>
+  </div>
+
+  <div className="contactCard">
+    <h4>GitHub</h4>
+    <a
+      href="https://github.com/Harsha2101"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      github.com/Harsha2101
+    </a>
+  </div>
+
+  <div className="contactCard">
+    <h4>Portfolio</h4>
+    <a
+      href="https://harsha-portfolio-flax.vercel.app/"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      View Live Portfolio
+    </a>
+  </div>
+
+</div>
 </section>
 
 <footer className="footer">
   <h3>Harsha Pande</h3>
 
-  <p>
-    MCA Student • MERN Stack Developer 
-  </p>
+  <p>MCA Student | MERN Stack Developer</p>
 
   <span>
-    Designed & Developed by Harsha Pande
+    Building modern web applications and transforming ideas into impactful digital experiences.
   </span>
 
-  <small>
-    © 2026 All Rights Reserved
-  </small>
+  <span>
+    Portfolio: harsha-portfolio-flax.vercel.app
+  </span>
+
+  <small>© 2026 Harsha Pande. All Rights Reserved.</small>
 </footer>
       </section>
     </>
